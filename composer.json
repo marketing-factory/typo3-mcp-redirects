@@ -11,7 +11,7 @@
 	],
 	"require": {
 		"php": ">=8.2",
-		"hn/typo3-mcp-server": "^0.7",
+		"hn/typo3-mcp-server": "<1.0",
 		"typo3/cms-core": "^13.4 || ^14.3",
 		"typo3/cms-redirects": "^13.4 || ^14.3"
 	},
