@@ -1,5 +1,5 @@
 {
-	"name": "mfd/mcp-redirects",
+	"name": "mfd/typo3-mcp-redirects",
 	"type": "typo3-cms-extension",
 	"description": "MCP tools to list, create, update, delete and test sys_redirect records, for hn/typo3-mcp-server",
 	"license": "GPL-2.0-or-later",

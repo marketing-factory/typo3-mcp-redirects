@@ -20,7 +20,7 @@ final class RedirectToolsTest extends FunctionalTestCase
 {
     protected array $coreExtensionsToLoad = ['redirects', 'workspaces'];
 
-    protected array $testExtensionsToLoad = ['hn/typo3-mcp-server', 'mfd/mcp-redirects'];
+    protected array $testExtensionsToLoad = ['hn/typo3-mcp-server', 'mfd/typo3-mcp-redirects'];
 
     protected function setUp(): void
     {

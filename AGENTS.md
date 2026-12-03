@@ -1,6 +1,6 @@
 # mcp_redirects: project notes for agents
 
-TYPO3 extension `mfd/mcp-redirects`: MCP tools (`RedirectList/Create/Update/Delete/Test`) for `sys_redirect`, on top of
+TYPO3 extension `mfd/typo3-mcp-redirects`: MCP tools (`RedirectList/Create/Update/Delete/Test`) for `sys_redirect`, on top of
 `hn/typo3-mcp-server`. Extracted from the T3CRR website (`packages/mcp_redirects`).
 
 ## Compatibility (keep it)

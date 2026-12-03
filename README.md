@@ -1,4 +1,4 @@
-# mfd/mcp-redirects
+# mfd/typo3-mcp-redirects
 
 MCP tools for TYPO3 redirects (`sys_redirect`), for [hn/typo3-mcp-server](https://github.com/hauptsacheNet/typo3-mcp-server).
 The server's own `WriteTable` cannot touch redirects (the table is not workspace-capable); this extension adds

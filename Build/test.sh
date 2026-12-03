@@ -26,7 +26,7 @@ cat > composer.json <<JSON
   "name": "scratch/mcp-redirects-test",
   "repositories": [{"type": "path", "url": "$package", "options": {"symlink": true}}],
   "require": {
-    "mfd/mcp-redirects": "@dev",
+    "mfd/typo3-mcp-redirects": "@dev",
     "typo3/cms-core": "$constraint",
     "typo3/cms-backend": "$constraint",
     "typo3/cms-extbase": "$constraint",
