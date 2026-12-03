@@ -1,0 +1,8 @@
+/vendor/
+/composer.lock
+.phpunit.cache/
+/.idea/
+.php-cs-fixer.cache
+.rector.cache
+/var/
+/public/

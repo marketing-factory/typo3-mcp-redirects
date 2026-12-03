@@ -1,0 +1,9 @@
+parameters:
+  level: 8
+  paths:
+    - Classes
+    - Tests
+  tmpDir: var/phpstan
+  ignoreErrors:
+    # MCP tool schemas and params are free-form arrays
+    - identifier: missingType.iterableValue

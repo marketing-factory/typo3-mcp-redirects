@@ -1,0 +1,12 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Mfd\McpRedirects\:
+    resource: '../Classes/*'
+
+  # public so that functional tests can fetch it with every typo3/testing-framework version
+  Mfd\McpRedirects\Redirect\RedirectManager:
+    public: true
